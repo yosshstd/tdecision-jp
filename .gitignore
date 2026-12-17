@@ -1,6 +1,15 @@
+# Allow-list only source files in the project root. Datasets and model runs stay local.
 *
 !/.gitignore
 !/README.md
+!/CMakeLists.txt
 !/requirements.txt
+!/dataset.py
+!/edit.py
+!/native.py
 !/jp.py
 !/test_jp.py
+!/bridge.cpp
+!/codec.cpp
+!/setup.sh
+!/run.sh
